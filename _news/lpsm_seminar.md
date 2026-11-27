@@ -6,4 +6,4 @@ inline: false
 related_posts: false
 ---
 
-Not the easiest one to describe in 40 minutes, but [here are the slides](/assets/pdf/research/pinn/slides_s2mix_njouvin.pdf) from my attempt with some drawings ! :)
+Not the easiest one to describe in 40 minutes, but [here are the slides](/assets/pdf/research/slides/slides_s2mix_njouvin.pdf) from my attempt with some drawings ! :)
